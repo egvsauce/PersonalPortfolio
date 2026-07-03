@@ -1,16 +1,18 @@
 "use client";
 
 import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion";
-import React, { useRef, useState } from 'react'
+import React, { useRef } from 'react'
 import Image from "next/image";
 import { projectsData } from "@/lib/data"
 import { BsArrowRight, BsChevronDown } from "react-icons/bs";
 
-type ProjectProps = (typeof projectsData)[number];
+type ProjectProps = (typeof projectsData)[number] & {
+    isExpanded: boolean;
+    onToggle: () => void;
+};
 
-export default function Project({title, description, tags, imageUrl, projectUrl, details}:
+export default function Project({title, description, tags, imageUrl, projectUrl, details, isExpanded, onToggle}:
 ProjectProps) {
-    const [isExpanded, setIsExpanded] = useState(false);
     const ref = useRef<HTMLDivElement>(null);
     const { scrollYProgress } = useScroll({
         target: ref,
@@ -74,7 +76,7 @@ ProjectProps) {
         <button
             type="button"
             aria-expanded={isExpanded}
-            onClick={() => setIsExpanded((current) => !current)}
+            onClick={onToggle}
             className="flex w-full items-center justify-end gap-1 bg-gray-100 px-5 py-2 text-xs font-medium text-gray-300 transition hover:bg-gray-200 hover:text-gray-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-gray-400"
         >
             <BsChevronDown
