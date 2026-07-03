@@ -1,13 +1,10 @@
 "use client";
-import { useRef, useEffect } from 'react';
 import React from 'react';
 import Image from 'next/image'
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { HiDownload } from "react-icons/hi";
 import BubblesBackground from "@/components/bubblebackground";
-import BubblesBackground2 from "@/components/bubblebackground2";
-import BubblesBackground3 from "@/components/bubblesbackground3";
 import { useActiveSectionContext } from '@/context/active-section-context';
 import { useSectionInView } from '@/lib/hooks';
 import { BsArrowRight, BsLinkedin } from "react-icons/bs";
@@ -63,8 +60,6 @@ export default function Intro() {
                 </motion.div>
             </div>
         </div>
-        <BubblesBackground2 />
-        <BubblesBackground3 />
         <BubblesBackground />
         {/*INTRO TEXT*/}
         <section className="space-y-4 z-50">

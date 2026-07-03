@@ -4,7 +4,8 @@ import React from "react";
 import SectionHeading from "./section-heading";
 import { motion } from "framer-motion";
 import { useSectionInView } from "@/lib/hooks";
-// import Image from "next/image"; // if you add an illustration
+import Image from "next/image";
+import gradpicImg from "@/public/gradpic.jpg";
 
 export default function About() {
   const { ref } = useSectionInView("About");
@@ -28,20 +29,22 @@ export default function About() {
       </div>
 
       {/* Content area */}
-      <div className="mt-8 grid gap-10 md:grid-cols-2 md:items-start">
-        {/* Illustration / avatar slot (optional) */}
-        <div className="hidden md:block">
-          {/* Example placeholder panel. Replace with Image if desired */}
-          {/* <Image src="/about-illustration.png" alt="" width={600} height={480} className="rounded-2xl shadow-xl" /> */}
-          <div className="h-64 rounded-2xl bg-gradient-to-br from-purple-500/20 to-sky-400/20 shadow-inner ring-1 ring-white/20 backdrop-blur-sm" />
+      <div className="mt-8 grid gap-10 md:grid-cols-2 md:items-stretch">
+        <div className="flex overflow-hidden rounded-3xl bg-[#26285A]/70 shadow-xl ring-1 ring-white/20">
+          <Image
+            src={gradpicImg}
+            alt="Ethan at graduation"
+            quality={95}
+            className="h-[18rem] w-full object-cover object-[center_34%] md:h-[19rem] md:object-[center_38%] lg:object-[center_34%]"
+          />
         </div>
 
         {/* Text */}
-        <div className="space-y-6 text-left grid gap-6 bg-[#640008]/70 rounded-3xl ring-3 ring-black/5">
-          <p className="text-gray-200 leading-relaxed rounded-xl p-5">
+        <div className="grid gap-3 bg-[#640008]/70 rounded-3xl ring-3 ring-black/5 lg:h-[19rem] lg:overflow-hidden">
+          <p className="text-gray-200 leading-relaxed rounded-xl px-5 pt-5">
             Hello! I&apos;m{" "}
             <span className="font-semibold">Ethan Vasquez</span>, a Computer
-            Science student and software engineer focused building clean,
+            Science student and software engineer focused on building clean,
             efficient, and reliable products. I have hands-on
             experience with{" "}
             <span className="rounded px-1 bg-gradient-to-r from-fuchsia-500/15 to-purple-500/15 text-purple-700 dark:text-purple-300">
@@ -57,7 +60,7 @@ export default function About() {
             </span>
             .
           </p>
-          <p className="text-gray-200 leading-relaxed rounded-xl p-5 -mt-8">
+          <p className="text-gray-200 leading-relaxed rounded-xl px-5 pb-5">
       I&apos;m passionate about learning new technologies and optimizing how data moves through systems. Courses like Data Structures & Algorithms and Theoretical Computer Science strengthened my interest in state management and system efficiency.
           </p>
         </div>
@@ -78,8 +81,7 @@ export default function About() {
             </div>
             <p>Arizona State University</p>
             <p>Society of Hispanic Professional Engineers</p>
-            <p>Grad: May 2026</p>
-            <p>GPA: 3.6 / 4.0</p>
+            <p>Graduated Cum Laude, July 2026</p>
           </div>
         </div>
 
@@ -90,10 +92,10 @@ export default function About() {
             Skills
           </h3>
           <ul className="space-y-2 text-gray-300">
-            <li>Object-Oriented Programming</li>
             <li>Full-Stack Development</li>
+            <li>Object-Oriented Programming</li>
             <li>Web Development</li>
-            <li>DevOps</li>
+            <li>Entrepreneurial Mindset</li>
           </ul>
         </div>
       </div>
