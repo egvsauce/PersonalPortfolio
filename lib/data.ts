@@ -75,25 +75,25 @@ export const projectsData = [
     projectUrl: "https://ombrinstudios.com",
     details: [
       {
-        title: "Hero and Brand Direction",
+        title: "Customer Websites & Branding",
         description:
-          "The landing experience leads with a bold visual identity, clear navigation, and a direct call-to-action for local businesses.",
+          "Many AZ locals have no online presence or intentionality with their websites, we help lead them in a better direction with a bold visual identity, clear navigation, and a direct call-to-action to grow their business.",
         imageUrl: ombrinGabrielImg,
         imagePosition: "center center",
         imageFit: "contain",
       },
       {
-        title: "Services Snapshot",
+        title: "Axe Throwing Software",
         description:
-          "The site frames Ombrin around online presence, branding, e-commerce, SEO, analytics, UI/UX, and web design support.",
+          "A mobile and web native app for axe throwing games and central admin controls. 8+ custom games with seasonal rotations and high quality effects that help make the axe throwing experience more memorable and invite players to return!",
         imageUrl: ombrinGameLobbyImg,
         imagePosition: "center center",
         imageFit: "contain",
       },
       {
-        title: "Responsive Presentation",
+        title: "Company Information",
         description:
-          "The layout uses a wide, image-forward design so the studio's personality is visible before users start scrolling.",
+          "I started this company with 2 of my best friends. We're all dedicated to helping our local community and finding ways to detach from corporations that are greedy and upcharge for every possible thing",
         imageUrl: ombrinAxeThrowingImg,
         imagePosition: "center 65%",
       },
@@ -102,7 +102,7 @@ export const projectsData = [
   {
     title: "RISC-V Web Assmebly IDE",
     description:
-      "RISC-V Emulator where students can run labs, test code, and visualize their code running",
+      "RISC-V Emulator and Teaching Platform where students can run labs, test code, and visualize their code running. Student Mode available for anyone to try out!",
     tags: ["React", "Next.js", "Python", "PostgreSQL", "Tailwind CSS"],
     imageUrl: riscvImg,
     projectUrl: "https://deployed-riscv.vercel.app/",
@@ -115,16 +115,16 @@ export const projectsData = [
         imagePosition: "left top",
       },
       {
-        title: "Lab Instructions",
+        title: "Instructor View",
         description:
-          "Instruction and preset panels sit beside the editor so students can follow labs without leaving the emulator.",
+          "Instructors and TAs have access to course material, rosters, student grades, lab submissions, and direct ability to create and control the platform",
         imageUrl: riscvTeacherViewImg,
         imagePosition: "right top",
       },
       {
-        title: "Run and Grade Flow",
+        title: "Grade Flow",
         description:
-          "Controls for running, stepping, resetting, grading, and reviewing submissions keep the lab workflow in one place.",
+          "Instructors have the ability to view individual submissions to identify similarity and catch potential cheating.",
         imageUrl: riscvGradingViewImg,
         imagePosition: "left bottom",
       },
@@ -133,7 +133,7 @@ export const projectsData = [
   {
     title: "AZ Lead Dashboard",
     description:
-      "A dashboard for entrepreneurs to find new clients anywhere in the world.",
+      "A dashboard for entrepreneurs to find new clients anywhere in the world. If interested, please contact me for a demo.",
     tags: ["Vanilla JavaScript", "HTML", "CSS", "API Calls"],
     imageUrl: azleadImg,
     projectUrl: "",
@@ -141,23 +141,23 @@ export const projectsData = [
       {
         title: "Global Lead Search",
         description:
-          "The dashboard helps entrepreneurs search for potential clients across different locations and markets.",
+          "Although it was made for Arizona, this dashboard helps entrepreneurs search for potential clients across different locations and markets.",
         imageUrl: azleadLeadsImg,
         imagePosition: "left top",
         imageFit: "contain",
       },
       {
-        title: "API-Driven Results",
+        title: "Client Discovery",
         description:
-          "Vanilla JavaScript powers API calls that pull lead data into a focused, browser-based workflow.",
+          "Using a custom scraper, apify, and google API calls, this dashboard can run multiple different search-jobs at the same time, finding potentially thousands of potential clients",
         imageUrl: azleadJobsImg,
         imagePosition: "center top",
         imageFit: "contain",
       },
       {
-        title: "Client Discovery",
+        title: "Custom Search Profiles",
         description:
-          "The interface is built for quickly scanning opportunities and finding useful prospects without extra setup.",
+          "Customizable profiles allow the user to describe exactly what they want to search for and what channels to navigate through. Results in much more specific clientele to be found",
         imageUrl: azleadProfilesImg,
         imagePosition: "right top",
         imageFit: "contain",
