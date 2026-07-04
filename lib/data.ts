@@ -5,6 +5,15 @@ import { LuGraduationCap } from "react-icons/lu";
 import ombrinImg from "@/public/ombrin.png";
 import riscvImg from "@/public/riscv.png";
 import azleadImg from "@/public/azlead.png";
+import ombrinGabrielImg from "@/public/Ombrin Studios/gabriel.png";
+import ombrinGameLobbyImg from "@/public/Ombrin Studios/gamelobby.png";
+import ombrinAxeThrowingImg from "@/public/Ombrin Studios/axethrowingexample.png";
+import riscvStudentViewImg from "@/public/RISC-V Web Assembly IDE/student_view.png";
+import riscvGradingViewImg from "@/public/RISC-V Web Assembly IDE/grading_view.png";
+import riscvTeacherViewImg from "@/public/RISC-V Web Assembly IDE/teacher_view.png";
+import azleadProfilesImg from "@/public/AZ Lead Dashboard/profiles.png";
+import azleadJobsImg from "@/public/AZ Lead Dashboard/jobs.png";
+import azleadLeadsImg from "@/public/AZ Lead Dashboard/leads.png";
 
 export const links = [
   {
@@ -69,22 +78,24 @@ export const projectsData = [
         title: "Hero and Brand Direction",
         description:
           "The landing experience leads with a bold visual identity, clear navigation, and a direct call-to-action for local businesses.",
-        imageUrl: ombrinImg,
-        imagePosition: "left top",
+        imageUrl: ombrinGabrielImg,
+        imagePosition: "center center",
+        imageFit: "contain",
       },
       {
         title: "Services Snapshot",
         description:
           "The site frames Ombrin around online presence, branding, e-commerce, SEO, analytics, UI/UX, and web design support.",
-        imageUrl: ombrinImg,
-        imagePosition: "center top",
+        imageUrl: ombrinGameLobbyImg,
+        imagePosition: "center center",
+        imageFit: "contain",
       },
       {
         title: "Responsive Presentation",
         description:
           "The layout uses a wide, image-forward design so the studio's personality is visible before users start scrolling.",
-        imageUrl: ombrinImg,
-        imagePosition: "right top",
+        imageUrl: ombrinAxeThrowingImg,
+        imagePosition: "center 65%",
       },
     ],
   },
@@ -100,21 +111,21 @@ export const projectsData = [
         title: "Editor Workspace",
         description:
           "The main workspace gives students a focused code editor for writing and testing RISC-V assembly programs.",
-        imageUrl: riscvImg,
+        imageUrl: riscvStudentViewImg,
         imagePosition: "left top",
       },
       {
         title: "Lab Instructions",
         description:
           "Instruction and preset panels sit beside the editor so students can follow labs without leaving the emulator.",
-        imageUrl: riscvImg,
+        imageUrl: riscvTeacherViewImg,
         imagePosition: "right top",
       },
       {
         title: "Run and Grade Flow",
         description:
           "Controls for running, stepping, resetting, grading, and reviewing submissions keep the lab workflow in one place.",
-        imageUrl: riscvImg,
+        imageUrl: riscvGradingViewImg,
         imagePosition: "left bottom",
       },
     ],
@@ -131,22 +142,25 @@ export const projectsData = [
         title: "Global Lead Search",
         description:
           "The dashboard helps entrepreneurs search for potential clients across different locations and markets.",
-        imageUrl: azleadImg,
+        imageUrl: azleadLeadsImg,
         imagePosition: "left top",
+        imageFit: "contain",
       },
       {
         title: "API-Driven Results",
         description:
           "Vanilla JavaScript powers API calls that pull lead data into a focused, browser-based workflow.",
-        imageUrl: azleadImg,
+        imageUrl: azleadJobsImg,
         imagePosition: "center top",
+        imageFit: "contain",
       },
       {
         title: "Client Discovery",
         description:
           "The interface is built for quickly scanning opportunities and finding useful prospects without extra setup.",
-        imageUrl: azleadImg,
+        imageUrl: azleadProfilesImg,
         imagePosition: "right top",
+        imageFit: "contain",
       },
     ],
   },
