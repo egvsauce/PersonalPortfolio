@@ -70,7 +70,7 @@ export const projectsData = [
     title: "Ombrin Studios",
     description:
       "Co-founded a local creative studio helping businesses with branding, online presence, software, and gaming services.",
-    tags: ["Vanilla JavaScript", "HTML", "CSS"],
+    tags: ["Vanilla JavaScript", "HTML", "CSS", "Flutter/Dart"],
     imageUrl: ombrinImg,
     projectUrl: "https://ombrinstudios.com",
     details: [
